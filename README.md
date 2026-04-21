@@ -1,4 +1,4 @@
-# 🐳 Trabajo Entorno con Docker & Bash
+# Trabajo Entorno con Docker & Bash
 
 ## ¿En que consiste?
 
